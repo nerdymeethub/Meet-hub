@@ -4,7 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Meet-Hub | Global Meeting Platform</title>
+<title>Meet Hub | Connect Worldwide</title>
 
 <style>
 * {
@@ -20,114 +20,127 @@ body {
 }
 
 header {
+  padding: 20px;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 20px 7%;
-  background: #101a30;
+  background: #111c32;
 }
 
 .logo {
   font-size: 25px;
   font-weight: bold;
-  color: #42b5ff;
+  color: #16d9c5;
 }
 
-nav a {
+.logo span {
   color: white;
-  text-decoration: none;
-  margin-left: 20px;
+}
+
+header button {
+  background: #16d9c5;
+  color: #081525;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 20px;
+  font-weight: bold;
 }
 
 .hero {
   text-align: center;
-  padding: 90px 20px;
+  padding: 75px 20px;
+  background: linear-gradient(140deg,#102b4c,#073b46);
 }
 
 .hero h1 {
-  font-size: 43px;
-  margin-bottom: 20px;
+  font-size: 38px;
+  margin-bottom: 15px;
 }
 
 .hero h1 span {
-  color: #42b5ff;
+  color: #16d9c5;
 }
 
 .hero p {
-  color: #b5c1d5;
+  color: #c5d5e7;
   line-height: 1.7;
-  max-width: 550px;
-  margin: auto;
-}
-
-.buttons {
-  margin-top: 30px;
-}
-
-button {
-  padding: 14px 23px;
-  border: none;
-  border-radius: 8px;
-  cursor: pointer;
-  font-weight: bold;
-  margin: 6px;
+  margin-bottom: 25px;
 }
 
 .primary {
-  background: #168cff;
-  color: white;
+  background: #16d9c5;
+  color: #071725;
+  border: none;
+  padding: 14px 25px;
+  border-radius: 25px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
 }
 
-.secondary {
-  background: #243550;
-  color: white;
+section {
+  padding: 35px 20px;
 }
 
-.container {
-  max-width: 750px;
-  margin: auto;
-  padding: 30px 20px;
-}
-
-.meeting-box {
-  background: #13213a;
-  padding: 30px;
-  border-radius: 15px;
-  text-align: center;
-}
-
-input {
-  width: 100%;
-  padding: 15px;
-  margin: 12px 0;
-  border: 1px solid #40516b;
-  border-radius: 8px;
-  background: #081328;
-  color: white;
+h2 {
+  margin-bottom: 20px;
+  color: #16d9c5;
 }
 
 .features {
   display: grid;
-  grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
-  gap: 18px;
-  margin-top: 35px;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 15px;
 }
 
-.feature {
-  background: #13213a;
-  padding: 25px;
-  border-radius: 12px;
+.card {
+  background: #14223a;
+  padding: 22px;
+  border-radius: 15px;
+  border: 1px solid #263a55;
 }
 
-.feature h3 {
-  color: #42b5ff;
+.card h3 {
   margin-bottom: 12px;
+}
+
+.card p {
+  color: #bdc9d8;
+  line-height: 1.6;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 14px;
+  margin: 8px 0;
+  border-radius: 10px;
+  border: 1px solid #344a66;
+  background: #0d1930;
+  color: white;
+}
+
+#messageList {
+  height: 180px;
+  overflow-y: auto;
+  background: #0d1930;
+  padding: 12px;
+  border-radius: 10px;
+  margin: 10px 0;
+}
+
+.message {
+  background: #203653;
+  padding: 10px;
+  border-radius: 10px;
+  margin: 7px 0;
+  overflow-wrap: anywhere;
 }
 
 footer {
   text-align: center;
-  padding: 30px;
-  color: #8292aa;
+  padding: 25px;
+  background: #111c32;
+  color: #aabbd0;
 }
 </style>
 </head>
@@ -135,107 +148,128 @@ footer {
 <body>
 
 <header>
-  <div class="logo">🌐 Meet-Hub</div>
-  <nav>
-    <a href="#home">Home</a>
-    <a href="#meet">Meet</a>
-    <a href="#features">Features</a>
-  </nav>
+  <div class="logo">MEET<span>HUB.</span></div>
+  <button onclick="document.getElementById('join').scrollIntoView()">
+    Join Now
+  </button>
 </header>
 
-<section class="hero" id="home">
-  <h1>Connect. Meet. <span>Anywhere.</span></h1>
+<div class="hero">
+  <h1>Meet The <span>World.</span></h1>
   <p>
-    Welcome to Meet-Hub, your global meeting platform.
-    Connect with friends, family, businesses and people
-    around the world.
+    Discover new people, make friends and connect
+    with amazing people from every corner of the world.
   </p>
+  <button class="primary"
+  onclick="document.getElementById('join').scrollIntoView()">
+    Get Started
+  </button>
+</div>
 
-  <div class="buttons">
-    <button class="primary" onclick="createMeeting()">
-      + Create Meeting
-    </button>
-    <button class="secondary"
-      onclick="document.getElementById('meet').scrollIntoView()">
-      Join Meeting
-    </button>
+<section>
+  <h2>Why Meet Hub?</h2>
+
+  <div class="features">
+    <div class="card">
+      <h3>🌍 Global Community</h3>
+      <p>Connect with people from different countries and cultures.</p>
+    </div>
+
+    <div class="card">
+      <h3>🤝 Make Friends</h3>
+      <p>Discover new friendships and meet interesting people.</p>
+    </div>
+
+    <div class="card">
+      <h3>💬 Live Chat Demo</h3>
+      <p>Try our simple local messaging demonstration.</p>
+    </div>
   </div>
 </section>
 
-<section class="container" id="meet">
-  <div class="meeting-box">
-    <h2>Join a Meeting</h2>
-    <p style="color:#b5c1d5;margin-top:12px">
-      Enter your meeting room ID below.
-    </p>
+<section id="join">
+  <h2>Join Meet Hub</h2>
 
-    <input id="roomID" placeholder="Enter Meeting ID">
+  <div class="card">
+    <form id="joinForm">
+      <input id="username" type="text"
+      placeholder="Your full name" required>
 
-    <button class="primary" onclick="joinMeeting()">
-      Join Now
-    </button>
+      <input id="country" type="text"
+      placeholder="Your country" required>
 
-    <p id="message" style="margin-top:15px;color:#42b5ff"></p>
+      <input id="email" type="email"
+      placeholder="Your email address" required>
+
+      <button class="primary" type="submit">
+        Create Demo Profile
+      </button>
+    </form>
+
+    <p id="profileStatus" style="margin-top:15px"></p>
   </div>
+</section>
 
-  <div class="features" id="features">
-    <div class="feature">
-      <h3>🌍 Global Connection</h3>
-      <p>Connect with people from anywhere in the world.</p>
+<section>
+  <h2>Meet Hub Chat Demo 💬</h2>
+
+  <div class="card">
+    <div id="messageList">
+      <div class="message">
+        Welcome to Meet Hub! Start a conversation.
+      </div>
     </div>
 
-    <div class="feature">
-      <h3>🎥 Video Meetings</h3>
-      <p>Our platform is designed for online video meetings.</p>
-    </div>
+    <input id="chatInput"
+    type="text" placeholder="Write a message...">
 
-    <div class="feature">
-      <h3>🔒 Privacy</h3>
-      <p>Privacy and security are important to Meet-Hub.</p>
-    </div>
-
-    <div class="feature">
-      <h3>💬 Communication</h3>
-      <p>Build connections and communicate globally.</p>
-    </div>
+    <button class="primary" onclick="sendMessage()">
+      Send Message
+    </button>
   </div>
 </section>
 
 <footer>
-  © 2026 Meet-Hub. All Rights Reserved.
-  <br><br>
-  Connecting The World 🌍
+  <p>© 2026 MEET HUB. All Rights Reserved.</p>
+  <p>Connecting The World 🌍</p>
 </footer>
 
 <script>
-function createMeeting() {
-  const id = Math.random().toString(36).substring(2,10).toUpperCase();
-  const url = window.location.origin + window.location.pathname + "#room=" + id;
+const form = document.getElementById("joinForm");
 
-  document.getElementById("roomID").value = id;
-  document.getElementById("message").innerText =
-    "Meeting ID: " + id + " | Share this link: " + url;
+form.addEventListener("submit", function(e) {
+  e.preventDefault();
 
-  if (navigator.clipboard) {
-    navigator.clipboard.writeText(url).catch(() => {});
-  }
+  const name = document.getElementById("username").value;
+  const country = document.getElementById("country").value;
 
-  document.getElementById("meet").scrollIntoView();
-}
+  localStorage.setItem("meetHubName", name);
+  localStorage.setItem("meetHubCountry", country);
 
-function joinMeeting() {
-  const id = document.getElementById("roomID").value.trim();
+  document.getElementById("profileStatus").innerText =
+    "Welcome " + name + " from " + country +
+    "! Your demo profile has been created.";
 
-  if (!id) {
-    document.getElementById("message").innerText =
-      "Please enter a Meeting ID.";
-    return;
-  }
+  form.reset();
+});
 
-  window.location.hash = "room=" + encodeURIComponent(id);
-  document.getElementById("message").innerText =
-    "Room ID accepted: " + id +
-    ". Video meeting service will be connected in the next development stage.";
+function sendMessage() {
+  const input = document.getElementById("chatInput");
+  const list = document.getElementById("messageList");
+
+  if (input.value.trim() === "") return;
+
+  const message = document.createElement("div");
+  message.className = "message";
+
+  const name = localStorage.getItem("meetHubName") || "Guest";
+
+  message.textContent = name + ": " + input.value;
+
+  list.appendChild(message);
+  input.value = "";
+
+  list.scrollTop = list.scrollHeight;
 }
 </script>
 
